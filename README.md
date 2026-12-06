@@ -14,3 +14,4 @@ assignments for the ITechResearch course.
 - Homework 3 - 21/11/2026 
 - Homework 4 - 28/11/2026
 - Homework 5 - 06/12/2026
+- Midterm 1 - 06/12/2026
