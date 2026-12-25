@@ -17,3 +17,4 @@ assignments for the ITechResearch course.
 - Midterm 1 - Midterm_Heart_Failure_EDA.ipynb - 06/12/2026
 - Homework 6 - 13/12/2026
 - Homework 7 - 20/12/2026
+- Homework 8 - 25/12/2026
