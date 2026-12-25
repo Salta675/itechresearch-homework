@@ -18,3 +18,4 @@ assignments for the ITechResearch course.
 - Homework 6 - 13/12/2026
 - Homework 7 - 20/12/2026
 - Homework 8 - 25/12/2026
+- main.py, features.py - 25/12/2026
